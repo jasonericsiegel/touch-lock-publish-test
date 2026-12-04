@@ -1,2 +1,3 @@
-# touch-lock-publish-test
-Touch Lock publishing fixture
+# Touch Lock GitHub fixture
+
+These files exercise the private GitHub test lock.
